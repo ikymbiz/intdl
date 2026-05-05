@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Storage - ダウンロードセンター</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f3f4f6;
+            --card-bg: #ffffff;
+            --text-main: #1f2937;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background-color: var(--card-bg);
+            padding: 1rem 2rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            width: 90%;
+            flex-grow: 1;
+        }
+        .download-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .file-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+        .file-icon {
+            font-size: 3rem;
+            background: #e5e7eb;
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+        .file-details h2 { margin: 0; font-size: 1.25rem; }
+        .file-details p { margin: 5px 0 0; color: #6b7280; font-size: 0.9rem; }
+
+        .btn-download {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 40px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background 0.2s;
+        }
+        .btn-download:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* 広告エリアのスタイリング */
+        .ad-section {
+            margin: 30px 0;
+            padding: 15px;
+            background: #fff;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+        }
+        .ad-label {
+            font-size: 10px;
+            color: #9ca3af;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.8rem;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">CloudDownloader</div>
+    <nav style="font-size: 0.9rem; color: #6b7280;">Terms | Privacy | Contact</nav>
+</header>
+
+<div class="container">
+    <div class="download-card">
+        <div class="file-info">
+            <div class="file-icon">📁</div>
+            <div class="file-details">
+                <h2>Project_Data_Final.zip</h2>
+                <p>ファイルサイズ: 14.2 MB | アップロード日: 2026/05/05</p>
+            </div>
+        </div>
+
+        <a href="#" class="btn-download">ファイルをダウンロード</a>
+
+        <div class="ad-section">
+            <span class="ad-label">Advertisement</span>
+            
+            <script src="https://adm.shinobi.jp/s/41bcc2744766bb5025a2bc0a5eb49a0e"></script>
+            </div>
+
+        <p style="font-size: 0.8rem; color: #9ca3af; line-height: 1.4;">
+            ※ダウンロードが開始されない場合は、ページを再読み込みしてください。<br>
+            当サービスは広告収益によって無料で運営されています。
+        </p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 CloudDownloader Service. All rights reserved.
+</footer>
+
+</body>
+</html>
